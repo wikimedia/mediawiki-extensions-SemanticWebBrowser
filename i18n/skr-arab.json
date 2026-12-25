@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"browsesw": "وکی تے سیمینٹک ویب ݙیکھو",
+	"swb_desc": "[[Special:BrowseSW|وکی اتے معنوی ویب ڳولو]] خاص ورقہ شامل کریندا ہے",
+	"swb_browse_article": "جیہڑے ورقے توں معنوی ڳول شروع کرݨا ہے، اوندا ناں درج کرو۔",
+	"swb_browse_go": "ونڄو",
+	"swb_browse_show_incoming": "اتھاں جوڑݨ آلیاں آوݨ آلیاں خاصیتاں ݙکھاؤ",
+	"swb_browse_hide_incoming": "اتھاں جوڑݨ آلیاں آوݨ آلیاں خاصیتاں لُکاؤ",
+	"swb_browse_no_outgoing": "ایں ورقے دیاں کوئی خاصیتاں کائنی ہن۔",
+	"swb_browse_no_incoming": "کوئی خاصیت ایں ورقے نال کائنی جوڑدی۔",
+	"swb_inverse_label_property": "اُلٹی خاصیت لیبل",
+	"swb_inverse_label_default": "$1 دا",
+	"swb_browse_error": "معنوی ڈیٹا Semantic Web Browser نال ہک غلطی دی وجہ توں لوڈ کائنی تھی سڳیا:"
+}
